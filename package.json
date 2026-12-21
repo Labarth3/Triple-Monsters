@@ -1,0 +1,15 @@
+{
+  "name": "triple-monsters",
+  "version": "1.1.0",
+  "description": "A browser puzzle game: merge three identical monsters to make them evolve.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes http-server . -p 8080 -c-1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
